@@ -3,6 +3,7 @@ using u16 = uint16_t;
 using u8 = uint8_t;
 
 // All primes <= n
+// https://github.com/tatyam-prime/kyopro_library/edit/master/EnumuratePrimes.hpp
 vector<u32> primes_upto(u32 n) {
     using namespace std;
     static constexpr int R[] = {1, 7, 11, 13, 17, 19, 23, 29};
