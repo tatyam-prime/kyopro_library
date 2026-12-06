@@ -1,5 +1,6 @@
-// 2 次元の点集合 (i, A[i]) に可換群の重みが付いたもの．矩形領域の重みの和を取れる．
+// 2 次元の点集合 (i, A[i]) に可換群の重み W[i] が付いたもの．矩形領域の重みの和を取れる．
 // 値域は勝手に座圧され，最適な段数になる
+// https://github.com/tatyam-prime/kyopro_library/blob/master/WeightedWaveletMatrix.hpp
 template<class K, class T = ll, int B = 16, auto Op = plus<>{}, auto Inv = negate<>{}>
 class weighted_wavelet_matrix {
     static_assert(B == 2 || B == 4 || B == 16);
