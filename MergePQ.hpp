@@ -1,4 +1,5 @@
 // merge two priority_queue s in optimal time : amortized O(log n) time
+// https://github.com/tatyam-prime/kyopro_library/blob/master/MergePQ.hpp
 template<class Q> void merge_heap(Q& dst, Q& src) {
     if (&dst == &src) return;
     struct A : Q { using Q::c; using Q::comp; };
